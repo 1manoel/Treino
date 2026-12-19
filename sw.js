@@ -1,11 +1,10 @@
 // Guarda o app no celular para funcionar sem internet.
-const CACHE = 'treino12-v1';
+const CACHE = 'treino12-v2';
 const FILES = [
-  './', 'index.html', 'manifest.webmanifest', 'fonts/fonts.css',
-  'fonts/barlow-latin-400-normal.woff2', 'fonts/barlow-latin-500-normal.woff2',
-  'fonts/barlow-latin-600-normal.woff2', 'fonts/barlow-latin-700-normal.woff2',
-  'fonts/barlow-condensed-latin-600-normal.woff2', 'fonts/barlow-condensed-latin-700-normal.woff2',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'
+  './', 'index.html', 'manifest.webmanifest',   'barlow-latin-400-normal.woff2', 'barlow-latin-500-normal.woff2',
+  'barlow-latin-600-normal.woff2', 'barlow-latin-700-normal.woff2',
+  'barlow-condensed-latin-600-normal.woff2', 'barlow-condensed-latin-700-normal.woff2',
+  'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
